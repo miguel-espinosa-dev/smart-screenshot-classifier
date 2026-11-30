@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+screenshots_entrada/
+screenshots_organizados/
+historial_clasificacion.csv
