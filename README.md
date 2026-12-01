@@ -24,9 +24,13 @@ smart-screenshot-classifier/
 
 ## Ejemplo de Ejecución
 
-Salida real procesando un lote de capturas de pantalla mediante inferencia local:
+Salida real procesando un lote de capturas de pantalla mediante inferencia remota:
 
-![Demostración de ejecución en terminal](assets/demo_terminal.png)
+![Demostración de ejecución en terminal](assets/demo_terminal_local.png)
+
+Salida real procesando un lote de capturas de pantalla mediante consumo de API para inferencia remota:
+
+![Demostración de ejecución en terminal](assets/demo_terminal_deepseek.png)
 
 ## Instalación y Uso
 
