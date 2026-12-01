@@ -22,6 +22,12 @@ smart-screenshot-classifier/
     └── file_manager.py   # Renombrado seguro y bitácora CSV
 ```
 
+## Ejemplo de Ejecución
+
+Salida real procesando un lote de capturas de pantalla mediante inferencia local:
+
+![Demostración de ejecución en terminal](assets/demo_terminal.png)
+
 ## Instalación y Uso
 
 1. Clonar el repositorio e instalar dependencias:
