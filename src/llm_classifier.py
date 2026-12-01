@@ -23,7 +23,7 @@ def _obtener_cliente_y_modelo() -> tuple[OpenAI, str]:
     if proveedor == "deepseek":
         cliente = OpenAI(
             api_key=os.getenv("DEEPSEEK_API_KEY"),
-            base_url="https://deepseek.com"
+            base_url="https://api.deepseek.com"
         )
         return cliente, "deepseek-chat"
 
